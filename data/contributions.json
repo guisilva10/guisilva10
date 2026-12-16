@@ -1,22 +1,22 @@
 {
   "username": "guisilva10",
-  "generated_at": "2026-12-15T01:44:00Z",
+  "generated_at": "2026-12-16T02:19:49Z",
   "range": {
     "start": "2025-12-14",
+    "end": "2026-12-16"
+  },
+  "total_contributions": 6473,
+  "active_days": 315,
+  "avg_per_active_day": 20.5,
+  "current_streak": {
+    "length": 68,
+    "start": "2026-10-09",
     "end": "2026-12-15"
   },
-  "total_contributions": 6303,
-  "active_days": 314,
-  "avg_per_active_day": 20.1,
-  "current_streak": {
-    "length": 67,
-    "start": "2026-10-09",
-    "end": "2026-12-14"
-  },
   "longest_streak": {
-    "length": 67,
+    "length": 68,
     "start": "2026-10-09",
-    "end": "2026-12-14"
+    "end": "2026-12-15"
   },
   "best_day": {
     "date": "2026-11-27",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 216
+      "total": 386
     }
   ],
   "days": [
@@ -1889,26 +1889,31 @@
     },
     {
       "date": "2026-12-11",
-      "count": 2,
+      "count": 14,
       "level": 1
     },
     {
       "date": "2026-12-12",
-      "count": 1,
-      "level": 1
+      "count": 29,
+      "level": 2
     },
     {
       "date": "2026-12-13",
-      "count": 1,
-      "level": 1
+      "count": 56,
+      "level": 3
     },
     {
       "date": "2026-12-14",
-      "count": 1,
-      "level": 1
+      "count": 55,
+      "level": 3
     },
     {
       "date": "2026-12-15",
+      "count": 21,
+      "level": 1
+    },
+    {
+      "date": "2026-12-16",
       "count": 0,
       "level": 0
     }
