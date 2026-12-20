@@ -1,31 +1,31 @@
 {
   "username": "guisilva10",
-  "generated_at": "2026-12-19T12:07:37Z",
+  "generated_at": "2026-12-20T12:16:28Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 6792,
-  "active_days": 319,
-  "avg_per_active_day": 21.3,
+  "total_contributions": 6800,
+  "active_days": 313,
+  "avg_per_active_day": 21.7,
   "current_streak": {
-    "length": 72,
+    "length": 73,
     "start": "2026-10-09",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "longest_streak": {
-    "length": 72,
+    "length": 73,
     "start": "2026-10-09",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "best_day": {
     "date": "2026-12-18",
-    "count": 187
+    "count": 194
   },
   "monthly": [
     {
       "month": "2025-12",
-      "total": 73
+      "total": 30
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 682
+      "total": 733
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-15",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-12-17",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2025-12-18",
-      "count": 11,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2025-12-20",
-      "count": 3,
-      "level": 1
-    },
     {
       "date": "2025-12-21",
       "count": 1,
@@ -920,7 +885,7 @@
     {
       "date": "2026-05-31",
       "count": 48,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-06-01",
@@ -960,7 +925,7 @@
     {
       "date": "2026-06-08",
       "count": 48,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-06-09",
@@ -1080,7 +1045,7 @@
     {
       "date": "2026-07-02",
       "count": 47,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-07-03",
@@ -1245,7 +1210,7 @@
     {
       "date": "2026-08-04",
       "count": 47,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-05",
@@ -1915,21 +1880,26 @@
     {
       "date": "2026-12-16",
       "count": 94,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-12-17",
-      "count": 13,
+      "count": 17,
       "level": 1
     },
     {
       "date": "2026-12-18",
-      "count": 187,
+      "count": 194,
       "level": 4
     },
     {
       "date": "2026-12-19",
-      "count": 1,
+      "count": 31,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": 10,
       "level": 1
     }
   ]
